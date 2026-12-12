@@ -1,0 +1,11 @@
+Arogya Diagnostics (fictional)  |  Report R13
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Vandana Gajbhiye   Age/Sex: 58/F   Collected: 2026-12-05
+Panel: Kidney function test (KFT)
+
+Test                    Result  Unit          Reference range
+Creatinine                 1.1  mg/dl         0.6 - 1.1
+Urea                        26  mg/dL         15 - 40
+Sodium                     139  mmol/L        135 - 145
+Potassium                  4.2  mmol/L        3.5 - 5.1

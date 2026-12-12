@@ -1,0 +1,18 @@
+{
+  "report_id": "R07",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Rekha Turkar",
+  "age": 41,
+  "sex": "F",
+  "collected_on": "2026-12-05",
+  "panel": "Thyroid profile",
+  "tests": [
+    {
+      "test": "TSH",
+      "value": 8.9,
+      "unit": "uIU/mL",
+      "ref_low": 0.4,
+      "ref_high": 4.5
+    }
+  ]
+}

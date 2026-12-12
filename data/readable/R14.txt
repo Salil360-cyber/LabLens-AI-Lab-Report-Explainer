@@ -1,0 +1,13 @@
+Arogya Diagnostics (fictional)  |  Report R14
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Bhaskar Shahare   Age/Sex: 61/M   Collected: 2026-12-05
+Panel: Complete Blood Count (CBC)
+
+Test                    Result  Unit          Reference range
+Hemoglobin                 6.4  g/dL          13.0 - 17.0
+RBC count                  2.6  million/cumm  4.5 - 5.5
+WBC count                 7200  /cumm         4000 - 11000
+Platelet count      (not reported)  /cumm         150000 - 410000
+Neutrophils                 62  %             40 - 80
+Lymphocytes                 30  %             20 - 40

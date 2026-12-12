@@ -1,0 +1,16 @@
+report_id,overall,abnormal_tests,critical_count,data_issues,organism,resistant_antibiotics
+R01,All within range,,0,,,
+R02,Discuss with doctor,Hemoglobin:LOW,0,,,
+R03,Discuss with doctor,Fasting glucose:HIGH;HbA1c:HIGH,0,,,
+R04,Discuss with doctor,HDL cholesterol:LOW;LDL cholesterol:HIGH;Total cholesterol:HIGH;Triglycerides:HIGH,0,,,
+R05,Urgent: contact doctor today,Creatinine:HIGH;Potassium:CRITICAL_HIGH;Urea:HIGH,1,,,
+R06,Urgent: contact doctor today,Platelet count:CRITICAL_LOW;WBC count:LOW,1,,,
+R07,Discuss with doctor,TSH:HIGH,0,,,
+R08,All within range,,0,,,
+R09,Check report,HbA1c:HIGH,0,UNIT_MISMATCH:Fasting glucose,,
+R10,Check report,,0,MISSING:WBC count,,
+R11,Discuss with doctor,,0,,Escherichia coli,Ampicillin;Ciprofloxacin;Cotrimoxazole
+R12,All within range,,0,,No growth,
+R13,All within range,,0,,,
+R14,Urgent: contact doctor today,Hemoglobin:CRITICAL_LOW;RBC count:LOW,1,MISSING:Platelet count,,
+R15,All within range,,0,,,

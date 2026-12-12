@@ -1,0 +1,32 @@
+{
+  "report_id": "R08",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Nitin Hedau",
+  "age": 38,
+  "sex": "M",
+  "collected_on": "2026-12-05",
+  "panel": "Liver function test (LFT)",
+  "tests": [
+    {
+      "test": "Total bilirubin",
+      "value": 1.2,
+      "unit": "mg/dL",
+      "ref_low": 0.3,
+      "ref_high": 1.2
+    },
+    {
+      "test": "SGPT (ALT)",
+      "value": 45,
+      "unit": "U/L",
+      "ref_low": null,
+      "ref_high": 45
+    },
+    {
+      "test": "SGOT (AST)",
+      "value": 31,
+      "unit": "U/L",
+      "ref_low": null,
+      "ref_high": 40
+    }
+  ]
+}

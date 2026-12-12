@@ -1,0 +1,39 @@
+{
+  "report_id": "R13",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Vandana Gajbhiye",
+  "age": 58,
+  "sex": "F",
+  "collected_on": "2026-12-05",
+  "panel": "Kidney function test (KFT)",
+  "tests": [
+    {
+      "test": "Creatinine",
+      "value": 1.1,
+      "unit": "mg/dl",
+      "ref_low": 0.6,
+      "ref_high": 1.1
+    },
+    {
+      "test": "Urea",
+      "value": 26,
+      "unit": "mg/dL",
+      "ref_low": 15,
+      "ref_high": 40
+    },
+    {
+      "test": "Sodium",
+      "value": 139,
+      "unit": "mmol/L",
+      "ref_low": 135,
+      "ref_high": 145
+    },
+    {
+      "test": "Potassium",
+      "value": 4.2,
+      "unit": "mmol/L",
+      "ref_low": 3.5,
+      "ref_high": 5.1
+    }
+  ]
+}

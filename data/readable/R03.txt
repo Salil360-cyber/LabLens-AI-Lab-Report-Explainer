@@ -1,0 +1,9 @@
+Arogya Diagnostics (fictional)  |  Report R03
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Mahesh Chaudhari   Age/Sex: 52/M   Collected: 2026-12-05
+Panel: Diabetes profile
+
+Test                    Result  Unit          Reference range
+Fasting glucose            142  mg/dL         70 - 100
+HbA1c                      7.4  %             4.0 - 5.6

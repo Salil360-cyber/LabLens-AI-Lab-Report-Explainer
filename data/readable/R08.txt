@@ -1,0 +1,10 @@
+Arogya Diagnostics (fictional)  |  Report R08
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Nitin Hedau   Age/Sex: 38/M   Collected: 2026-12-05
+Panel: Liver function test (LFT)
+
+Test                    Result  Unit          Reference range
+Total bilirubin            1.2  mg/dL         0.3 - 1.2
+SGPT (ALT)                  45  U/L           < 45
+SGOT (AST)                  31  U/L           < 40

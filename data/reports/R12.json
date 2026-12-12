@@ -1,0 +1,16 @@
+{
+  "report_id": "R12",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Deepak Lilhare",
+  "age": 44,
+  "sex": "M",
+  "collected_on": "2026-12-05",
+  "panel": "Urine culture & sensitivity",
+  "tests": [],
+  "culture": {
+    "specimen": "Urine (midstream)",
+    "organism": null,
+    "colony_count": "No growth after 48 hours of incubation",
+    "sensitivity": []
+  }
+}

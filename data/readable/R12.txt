@@ -1,0 +1,9 @@
+Arogya Diagnostics (fictional)  |  Report R12
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Deepak Lilhare   Age/Sex: 44/M   Collected: 2026-12-05
+Panel: Urine culture & sensitivity
+
+Specimen: Urine (midstream)
+Organism: No growth
+Colony count: No growth after 48 hours of incubation

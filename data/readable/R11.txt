@@ -1,0 +1,17 @@
+Arogya Diagnostics (fictional)  |  Report R11
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Manisha Wanjari   Age/Sex: 36/F   Collected: 2026-12-05
+Panel: Urine culture & sensitivity
+
+Specimen: Urine (midstream)
+Organism: Escherichia coli
+Colony count: >100000 CFU/mL
+Antibiotic sensitivity (S = sensitive, I = intermediate, R = resistant):
+  Ampicillin      R
+  Ciprofloxacin   R
+  Cotrimoxazole   R
+  Nitrofurantoin  S
+  Fosfomycin      S
+  Amikacin        S
+  Ceftriaxone     I

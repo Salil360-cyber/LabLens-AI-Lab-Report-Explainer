@@ -1,0 +1,39 @@
+{
+  "report_id": "R04",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Arun Nimje",
+  "age": 47,
+  "sex": "M",
+  "collected_on": "2026-12-05",
+  "panel": "Lipid profile",
+  "tests": [
+    {
+      "test": "Total cholesterol",
+      "value": 238,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 200
+    },
+    {
+      "test": "LDL cholesterol",
+      "value": 162,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 100
+    },
+    {
+      "test": "HDL cholesterol",
+      "value": 35,
+      "unit": "mg/dL",
+      "ref_low": 40,
+      "ref_high": null
+    },
+    {
+      "test": "Triglycerides",
+      "value": 210,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 150
+    }
+  ]
+}

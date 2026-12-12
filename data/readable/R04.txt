@@ -1,0 +1,11 @@
+Arogya Diagnostics (fictional)  |  Report R04
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Arun Nimje   Age/Sex: 47/M   Collected: 2026-12-05
+Panel: Lipid profile
+
+Test                    Result  Unit          Reference range
+Total cholesterol          238  mg/dL         < 200
+LDL cholesterol            162  mg/dL         < 100
+HDL cholesterol             35  mg/dL         > 40
+Triglycerides              210  mg/dL         < 150

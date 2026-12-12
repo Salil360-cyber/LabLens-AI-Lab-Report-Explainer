@@ -1,0 +1,53 @@
+{
+  "report_id": "R06",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Komal Shende",
+  "age": 23,
+  "sex": "F",
+  "collected_on": "2026-12-05",
+  "panel": "Complete Blood Count (CBC)",
+  "tests": [
+    {
+      "test": "Hemoglobin",
+      "value": 12.4,
+      "unit": "g/dL",
+      "ref_low": 12.0,
+      "ref_high": 15.5
+    },
+    {
+      "test": "RBC count",
+      "value": 4.3,
+      "unit": "million/cumm",
+      "ref_low": 3.8,
+      "ref_high": 4.8
+    },
+    {
+      "test": "WBC count",
+      "value": 3400,
+      "unit": "/cumm",
+      "ref_low": 4000,
+      "ref_high": 11000
+    },
+    {
+      "test": "Platelet count",
+      "value": 38000,
+      "unit": "/cumm",
+      "ref_low": 150000,
+      "ref_high": 410000
+    },
+    {
+      "test": "Neutrophils",
+      "value": 62,
+      "unit": "%",
+      "ref_low": 40,
+      "ref_high": 80
+    },
+    {
+      "test": "Lymphocytes",
+      "value": 30,
+      "unit": "%",
+      "ref_low": 20,
+      "ref_high": 40
+    }
+  ]
+}

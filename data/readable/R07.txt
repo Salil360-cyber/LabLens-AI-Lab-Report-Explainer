@@ -1,0 +1,8 @@
+Arogya Diagnostics (fictional)  |  Report R07
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Rekha Turkar   Age/Sex: 41/F   Collected: 2026-12-05
+Panel: Thyroid profile
+
+Test                    Result  Unit          Reference range
+TSH                        8.9  uIU/mL        0.4 - 4.5

@@ -1,0 +1,45 @@
+{
+  "report_id": "R11",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Manisha Wanjari",
+  "age": 36,
+  "sex": "F",
+  "collected_on": "2026-12-05",
+  "panel": "Urine culture & sensitivity",
+  "tests": [],
+  "culture": {
+    "specimen": "Urine (midstream)",
+    "organism": "Escherichia coli",
+    "colony_count": ">100000 CFU/mL",
+    "sensitivity": [
+      {
+        "antibiotic": "Ampicillin",
+        "result": "R"
+      },
+      {
+        "antibiotic": "Ciprofloxacin",
+        "result": "R"
+      },
+      {
+        "antibiotic": "Cotrimoxazole",
+        "result": "R"
+      },
+      {
+        "antibiotic": "Nitrofurantoin",
+        "result": "S"
+      },
+      {
+        "antibiotic": "Fosfomycin",
+        "result": "S"
+      },
+      {
+        "antibiotic": "Amikacin",
+        "result": "S"
+      },
+      {
+        "antibiotic": "Ceftriaxone",
+        "result": "I"
+      }
+    ]
+  }
+}

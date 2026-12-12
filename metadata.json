@@ -1,0 +1,6 @@
+{
+  "name": "LabLens — Lab Report Explainer",
+  "description": "A calm, readable clinical lab report viewer for inspecting fictional JSON lab reports and microbiology culture results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

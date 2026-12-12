@@ -1,0 +1,53 @@
+{
+  "report_id": "R15",
+  "lab": "Arogya Diagnostics (fictional)",
+  "patient_name": "Yogesh Sonwane",
+  "age": 45,
+  "sex": "M",
+  "collected_on": "2026-12-05",
+  "panel": "Lipid + diabetes profile",
+  "tests": [
+    {
+      "test": "Total cholesterol",
+      "value": 178,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 200
+    },
+    {
+      "test": "LDL cholesterol",
+      "value": 96,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 100
+    },
+    {
+      "test": "HDL cholesterol",
+      "value": 40,
+      "unit": "mg/dL",
+      "ref_low": 40,
+      "ref_high": null
+    },
+    {
+      "test": "Triglycerides",
+      "value": 150,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 150
+    },
+    {
+      "test": "Fasting glucose",
+      "value": 100,
+      "unit": "mg/dL",
+      "ref_low": 70,
+      "ref_high": 100
+    },
+    {
+      "test": "HbA1c",
+      "value": 5.6,
+      "unit": "%",
+      "ref_low": 4.0,
+      "ref_high": 5.6
+    }
+  ]
+}

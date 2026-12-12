@@ -1,0 +1,9 @@
+Arogya Diagnostics (fictional)  |  Report R09
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Sanjay Patle   Age/Sex: 55/M   Collected: 2026-12-05
+Panel: Diabetes profile
+
+Test                    Result  Unit          Reference range
+Fasting glucose            7.8  mmol/L        3.9 - 5.6
+HbA1c                      6.9  %             4.0 - 5.6

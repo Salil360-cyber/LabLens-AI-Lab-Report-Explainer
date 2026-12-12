@@ -1,0 +1,13 @@
+Arogya Diagnostics (fictional)  |  Report R01
+ALL DATA IS FICTIONAL - FOR A PORTFOLIO DEMO
+
+Patient: Priya Bhoyar   Age/Sex: 29/F   Collected: 2026-12-05
+Panel: Complete Blood Count (CBC)
+
+Test                    Result  Unit          Reference range
+Hemoglobin                13.8  g/dL          12.0 - 15.5
+RBC count                  4.3  million/cumm  3.8 - 4.8
+WBC count                 7200  /cumm         4000 - 11000
+Platelet count          245000  /cumm         150000 - 410000
+Neutrophils                 62  %             40 - 80
+Lymphocytes                 30  %             20 - 40

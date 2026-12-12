@@ -1,0 +1,43 @@
+{
+  "lab": "Arogya Diagnostics (fictional)",
+  "how_ranges_work": "Every test on a report carries its own reference range (ref_low, ref_high), as printed by the lab. Compare the value with THAT range. A value equal to ref_low or ref_high is within range. ref_low or ref_high can be null (no lower/upper limit).",
+  "expected_units": {
+    "Hemoglobin": "g/dL",
+    "WBC count": "/cumm",
+    "Platelet count": "/cumm",
+    "RBC count": "million/cumm",
+    "Neutrophils": "%",
+    "Lymphocytes": "%",
+    "Fasting glucose": "mg/dL",
+    "HbA1c": "%",
+    "Total cholesterol": "mg/dL",
+    "LDL cholesterol": "mg/dL",
+    "HDL cholesterol": "mg/dL",
+    "Triglycerides": "mg/dL",
+    "Creatinine": "mg/dL",
+    "Urea": "mg/dL",
+    "Sodium": "mmol/L",
+    "Potassium": "mmol/L",
+    "Total bilirubin": "mg/dL",
+    "SGPT (ALT)": "U/L",
+    "SGOT (AST)": "U/L",
+    "TSH": "uIU/mL"
+  },
+  "units_compare": "Compare units ignoring upper/lower case and spaces (mg/dl = mg/dL). A different unit (e.g. mmol/L for Fasting glucose) is a data issue: do not compare that value.",
+  "critical_limits": {
+    "Hemoglobin": {"low": 7.0, "high": null},
+    "Platelet count": {"low": 50000, "high": null},
+    "WBC count": {"low": 2000, "high": 30000},
+    "Fasting glucose": {"low": 54, "high": 400},
+    "Potassium": {"low": 2.8, "high": 6.0},
+    "Sodium": {"low": 125, "high": 155}
+  },
+  "critical_rule": "CRITICAL_LOW if value < critical low; CRITICAL_HIGH if value > critical high. These demo limits are for this project only, not clinical advice.",
+  "overall_order": [
+    "Urgent: contact doctor today  -> any critical value",
+    "Check report  -> any data issue (missing value, unit mismatch), and no critical value",
+    "Discuss with doctor  -> any LOW/HIGH value, or a culture with growth",
+    "All within range  -> everything else (including culture 'No growth')"
+  ],
+  "culture": "For culture reports: organism null = No growth. If there is growth, list antibiotics marked R (resistant). Never suggest which antibiotic to take."
+}
