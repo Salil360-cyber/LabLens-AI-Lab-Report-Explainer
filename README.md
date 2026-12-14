@@ -6,6 +6,8 @@
 
 ![LabLens home page](docs/screenshots/01_home.jpg)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## The problem
 
 Lab reports are full of numbers, units and medical words. Many people can't tell which values are outside range, which ones need a doctor today and which can wait. They search online and panic, or they miss something that needed attention. A culture report with "R" against three antibiotics means little to most families.
